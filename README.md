@@ -79,4 +79,5 @@
 
 ## 联系作者
 
-欢迎交流 Prompt Engineering / AI 产品方向，可通过 GitHub Issues 留言。
+欢迎交流 Prompt Engineering / AI 产品方向。  
+Email：yue111yoki@163.com  或通过 GitHub Issues 留言。
