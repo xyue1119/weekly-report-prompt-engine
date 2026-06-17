@@ -77,7 +77,6 @@
 
 ---
 
-## 关于作者
+## 联系作者
 
-许玥 · 寻求 AI 产品 / 数据产品方向实习  
-[xy1119@163.com](mailto:xy1119@163.com)
+欢迎交流 Prompt Engineering / AI 产品方向，可通过 GitHub Issues 留言。
